@@ -1,0 +1,15 @@
+{
+  "name": "hospital_triage_api",
+  "version": "1.0.0",
+  "description": "CST3106 Lab 12 - Express API that lists patients from the Hospital Triage MySQL database",
+  "main": "get_patients.js",
+  "scripts": {
+    "start": "node get_patients.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.1"
+  }
+}
