@@ -1,5 +1,5 @@
 // get_patients.js
-// Uses the Hospital Triage database designed in Lab 11 (see schema.sql).
+// Uses the Hospital Triage database designed in Lab 11.
 //
 // Start with:  node get_patients.js
 // Then visit:  http://localhost:3000/patients
