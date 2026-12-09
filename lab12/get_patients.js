@@ -5,10 +5,10 @@
 // Then visit:  http://localhost:3000/patients
 //
 // Endpoints
-//   GET  /patients  -> full list of patients (what administrators see)
+//   GET  /patients  -> full list of patients 
 //   POST /signin    -> a patient signs in with their name + unique email and
-//                      gets an approximate wait time (Assignment #3)
-//   GET  /triage    -> the waiting list, highest attention first (bonus)
+//                      gets an approximate wait time 
+//   GET  /triage    -> the waiting list, highest attention first 
 
 require('dotenv').config();              // loads DB_* values from the .env file
 const express = require('express');
